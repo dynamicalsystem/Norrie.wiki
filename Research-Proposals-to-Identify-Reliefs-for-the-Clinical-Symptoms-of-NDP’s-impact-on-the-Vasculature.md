@@ -56,7 +56,7 @@ Controlled mouse models of Norrie could be used to test some of these hypotheses
 
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
-References
+#References
 [1] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease”
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292
@@ -81,7 +81,7 @@ Fritz Ihler, Mattis Bertlich, Kariem Sharaf, Sebastian Strieth, Michael Strupp a
 June 20, 2012, DOI: 10.1371/journal.pone.0039086
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086
 
-Acknowledgements
+#Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this living document to breath.
 Professor Corne Kros http://www.sussex.ac.uk/profiles/1522
 Professor Wolfgang Berger
