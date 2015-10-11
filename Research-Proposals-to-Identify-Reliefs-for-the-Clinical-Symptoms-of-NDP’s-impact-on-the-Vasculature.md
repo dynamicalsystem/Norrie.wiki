@@ -18,7 +18,7 @@ As the eye ages secondary issues affecting its health emerge.  These include shr
 It’s possible to envisage that the optic nerve remains intact in this process and that the visual processing aspects of the brain are formed.  Would it be possible to stimulate the optic nerve it might be possible to to approximate light perception by interfacing to the optic nerve or using alternative “imaging” techniques such as echo-location [?] or tongue stimulation [?].  The probability of repairing the eye and returning sight to normality by forming retinas seems remote when talking to ophthalmic professionals.
 
 #Hearing Loss
-Because the hearing deteriorates over time it seems reasonable to assume that this symptom differs from the retinal failures.  Where the ocular features are a function of the development of the eye, with retinas failing to form properly and the creation of retrolental gunk which clouds the vitreous, hearing performance is normal in early life, degenerating at variable pace over years.  Rehm et al, 2002 [1] and various underlying works by Berger show that when studying the interaction between the cochlea and its vasculature there are marked differences between mice modelling Norrie and their controls.  Anecdotal evidence suggests that hearing ability in impaired subjects varies acutely with hunger and blood pressure tablets.
+Because the hearing deteriorates over time it seems reasonable to assume that this symptom differs from the retinal failures.  Where the ocular features are a function of the development of the eye, with retinas failing to form properly and the creation of retrolental gunk which clouds the vitreous, hearing performance is normal in early life, degenerating at variable pace over years.  Rehm et al, 2002 [[1]] and various underlying works by Berger show that when studying the interaction between the cochlea and its vasculature there are marked differences between mice modelling Norrie and their controls.  Anecdotal evidence suggests that hearing ability in impaired subjects varies acutely with hunger and blood pressure tablets.
 
 Wider conversations with the scientific hearing community yield the opportunity cross pollinate ideas from other diseases.  A conversation with Corne Kros of Sussex University brought attention to a study of Betahistine’s effect on the cochlea capillaries in guinea pigs [5].  This work shows a sigmoid increase in blood flow in the cochlea with dose.  This substantiates the application of Betahistine to Ménière’s Disease, a condition that causes degenerative hearing loss as well as tinnitus and attacks of vertigo.
 
@@ -57,7 +57,7 @@ Controlled mouse models of Norrie could be used to test some of these hypotheses
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
 #References
-[1] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease”
+[[1]] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease”
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292
 http://www.jneurosci.org/content/22/11/4286.full
@@ -83,8 +83,13 @@ http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086
 
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this living document to breath.
+
 Professor Corne Kros http://www.sussex.ac.uk/profiles/1522
+
 Professor Wolfgang Berger
+
 Kathy Simms
+
 Aled
+
 Ramzi Kilani
