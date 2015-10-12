@@ -6,7 +6,7 @@ Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie
 - Blindness, usually from birth.
 - Deafness, deteriorating from variable age at variable rate.
 - Cognitive Impairment, varying from none to profound
-- Erectile disfunction, varying in extent
+- Erectile dysfunction, varying in extent
 - Varicose veins/ulcers
 
 #Blindness
@@ -61,7 +61,7 @@ There is much that could be done.  Perhaps the most important piece of work in t
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292.
 
-<a name="2">2.</a> [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](Missing Link) [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png)](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
+<a name="2">2.</a> [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](Missing Link) [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/2/23/Icons-mini-file_acrobat.gif)](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
 M. Warburg.
 Acta Opthalmologica \[supplement\] (Kbh) 1966, 89 pp1-147.
 
@@ -76,7 +76,7 @@ Wolfgang Berger, Dorien van de Pol, Dietmar Bächner, Frank Oerlemans, Huub Wink
 Human Molecular Genetics, 1996, Vol. 5, No. 1 pp51-59
 
 [5] "Betahistine Exerts a Dose-Dependent Effect on Cochlear Stria Vascularis Blood Flow in Guinea Pigs In Vivo”
-Fritz Ihler, Mattis Bertlich, Kariem Sharaf, Sebastian Strieth, Michael Strupp and      Martin Canis
+Fritz Ihler, Mattis Bertlich, Kariem Sharaf, Sebastian Strieth, Michael Strupp and Martin Canis
 June 20, 2012, DOI: 10.1371/journal.pone.0039086
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086
 
@@ -92,3 +92,6 @@ Kathy Simms
 Aled
 
 Ramzi Kilani
+
+[PDF Icon][https://upload.wikimedia.org/wikipedia/commons/2/23/Icons-mini-file_acrobat.gif]
+[External Icon][]
