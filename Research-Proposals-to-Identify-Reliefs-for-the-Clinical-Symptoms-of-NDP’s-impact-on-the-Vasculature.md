@@ -57,14 +57,13 @@ Controlled mouse models of Norrie could be used to test some of these hypotheses
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
 #References
-<a name="1">[1]</a> [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full) "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease”
+<a name="1">1.</a> [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full) [![Rehm et al, 2002](https://commons.wikimedia.org/wiki/File%3ANew_internal_link.png](../Papers/jneurosci4286.full.pdf)] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease.”
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
-The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292
-[![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full)
+The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292.
 
-[2] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
-M. Warburg
-Acta Opthalmologica [supplement] (Kbh) 1966, 89 pp1-147
+<a name="2">2.</a> [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](Missing Link) [![Warburg, 1966](https://commons.wikimedia.org/wiki/File%3ANew_internal_link.png](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
+M. Warburg.
+Acta Opthalmologica [supplement] (Kbh) 1966, 89 pp1-147.
 
 [3] "Norrie’s disease in an Asian family"
 DG Harendra de Silva and DBK de Silva
