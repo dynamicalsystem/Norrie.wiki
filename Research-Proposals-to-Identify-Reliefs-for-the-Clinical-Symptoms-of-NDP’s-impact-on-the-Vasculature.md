@@ -32,7 +32,7 @@ Some clinical professionals take the anecdotal view that this symptom may be con
 A meta review of the literature covering the cognitive abilities of blind children with different root causes would establish the statistical significance of the relative frequency of cognitive impairment in Norrie sufferers.  Field work will be necessary to form coherent statistics describing the distribution of cognitive impairment within the ND subgroup.
 
 #Erectile Dysfunction
-Anecdotal evidence from the 2015 NDA Conference, Boston MA suggests that most sufferers do not experience erections.  A small number procreate suggesting that the problem is either correctible or variable in nature.  The literature scopes he presence of NDP to the neural layers of the retina, the brain, and the spiral ganglion and stria vascularis of the cochlea.  Interestingly Berger 92 is cited [1] as excluding the expression of the protein (norrin?) in the testes amongst the other major organs.
+Anecdotal evidence from the 2015 NDA Conference, Boston MA suggests that most sufferers do not experience erections.  A small number procreate suggesting that the problem is either correctible or variable in nature.  The literature scopes he presence of NDP to the neural layers of the retina, the brain, and the spiral ganglion and stria vascularis of the cochlea.  Interestingly Berger 92 is cited by Rehm et al<sup>[\[note 1\]](#1)</sup> as excluding the expression of the protein (norrin?) in the testes amongst the other major organs.
 
 ##Hypothesis
 A social science approach of interviews with sufferers and their families could identify if the condition is variable, treatable or both.  In either case further study would allow greater knowledge to accrue about the vascular system, providing secondary benefits to the subjects of other diseases.  The locality of the protein seems broadly relevant to the other symptoms so the impact on the reproductive mechanics, where the protein doesn’t occur, may provide clues into how the disease behaves systemically.  Tests focusing on circulation could point the way to a better understanding of the more general impact the disease has on the vascular..
@@ -69,7 +69,6 @@ Acta Opthalmologica \[supplement\] (Kbh) 1966, 89 pp1-147.
 DG Harendra de Silva and DBK de Silva.
 British Journal of Ophthalmology, 1988, 72, pp62-64.
 
-
 <a name="4">4.</a> [![Berger et al, 1996][External Icon]](
 http://hmg.oxfordjournals.org/content/5/1/51.long) [![Berger et al, 1996][PDF Icon]](../Papers/Hum. Mol. Genet.-1996-Berger-51-9.pdf) "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."
 Wolfgang Berger, Dorien van de Pol, Dietmar Bächner, Frank Oerlemans, Huub Winkens, Horst Hameister, Bé Wieringa, Wiljan Hendriks and Hans-Hilger Ropers
@@ -89,7 +88,7 @@ Professor Wolfgang Berger
 
 Kathy Simms
 
-Aled
+Aled Rowlands
 
 Ramzi Kilani
 
