@@ -23,7 +23,7 @@ Because the hearing deteriorates over time it seems reasonable to assume that th
 Wider conversations with the scientific hearing community yield the opportunity cross pollinate ideas from other diseases.  A conversation with Corne Kros of Sussex University brought attention to a study of Betahistine’s effect on the cochlea capillaries in guinea pigs [5].  This work shows a sigmoid increase in blood flow in the cochlea with dose.  This substantiates the application of Betahistine to Ménière’s Disease, a condition that causes degenerative hearing loss as well as tinnitus and attacks of vertigo.
 
 ##Hypotheses
-It ought to be possible to understand the degeneration of hearing as function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in [1] affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.  It is possible that the elasticity of the pipes (capillaries?) increases and affects delivery of blood to the smaller vessels.  This might be comparitively measurable by taking proxies from other avenues of research aimed at reducing vascular stiffness such as warfarin, statins, lysinapril, and the measures taken by body builders to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative. More probably, applications of Betahistine to Norrie mice in a specialisation of Rehm’s study could easily yield fruit for a very simple treatment.
+It ought to be possible to understand the degeneration of hearing as function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in [1] affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.  It is possible that the elasticity of the pipes (capillaries?) increases and affects delivery of blood to the smaller vessels.  This might be comparatively measurable by taking proxies from other avenues of research aimed at reducing vascular stiffness such as warfarin, statins, lysinapril, and the measures taken by body builders to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative. More probably, applications of Betahistine to Norrie mice in a specialisation of Rehm’s study could easily yield fruit for a very simple treatment.
 
 #Cognitive Impairment
 Some clinical professionals take the anecdotal view that this symptom may be confused by lack of stimulation and education; that the symptom is environmental rather than a function of the disease.  The early literature, however, shows that impairment exists in a high proportion of sufferers [2].  Later studies report that the cognitive impairment may deteriorate over time in a similar manner to the hearing [3].
@@ -31,7 +31,7 @@ Some clinical professionals take the anecdotal view that this symptom may be con
 ##Hypotheses
 A meta review of the literature covering the cognitive abilities of blind children with different root causes would establish the statistical significance of the relative frequency of cognitive impairment in Norrie sufferers.  Field work will be necessary to form coherent statistics describing the distribution of cognitive impairment within the ND subgroup.
 
-#Erectile Disfunction
+#Erectile Dysfunction
 Anecdotal evidence from the 2015 NDA Conference, Boston MA suggests that most sufferers do not experience erections.  A small number procreate suggesting that the problem is either correctible or variable in nature.  The literature scopes he presence of NDP to the neural layers of the retina, the brain, and the spiral ganglion and stria vascularis of the cochlea.  Interestingly Berger 92 is cited [1] as excluding the expression of the protein (norrin?) in the testes amongst the other major organs.
 
 ##Hypothesis
@@ -57,11 +57,9 @@ Controlled mouse models of Norrie could be used to test some of these hypotheses
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
 #References
-<a name="1">[1]</a> "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease”
+<a name="1">[1]</a> [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full) "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease”
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
-
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292
-
 [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full)
 
 [2] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
