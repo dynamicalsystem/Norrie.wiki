@@ -57,22 +57,23 @@ Controlled mouse models of Norrie could be used to test some of these hypotheses
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
 #References
-<a name="1">1.</a> [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full) [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png](../Papers/jneurosci4286.full.pdf)] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease.”
+<a name="1">1.</a> [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full) [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png)](../Papers/jneurosci4286.full.pdf)] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease.”
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292.
 
-<a name="2">2.</a> [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](Missing Link) [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
+<a name="2">2.</a> [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](Missing Link) [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png)](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
 M. Warburg.
 Acta Opthalmologica \[supplement\] (Kbh) 1966, 89 pp1-147.
 
-<a name="3">3.</a> [![de Silva, 1988](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1041368/pdf/brjopthal00605-0064.pdf) [![de Silva, 1988](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png](../Papers/brjopthal00605-0064.pdf)] "Norrie's disease in an Asian family"
+<a name="3">3.</a> [![de Silva, 1988](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1041368/pdf/brjopthal00605-0064.pdf) [![de Silva, 1988](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png)](../Papers/brjopthal00605-0064.pdf)] "Norrie's disease in an Asian family"
 DG Harendra de Silva and DBK de Silva.
 British Journal of Ophthalmology, 1988, 72, pp62-64.
 
-[4] "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."
+
+<a name="4">4.</a> [![Berger et al, 1996](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](
+http://hmg.oxfordjournals.org/content/5/1/51.long) [![Berger et al, 1996](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png)](../Papers/Hum. Mol. Genet.-1996-Berger-51-9.pdf)] "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."
 Wolfgang Berger, Dorien van de Pol, Dietmar Bächner, Frank Oerlemans, Huub Winkens, Horst Hameister, Bé Wieringa, Wiljan Hendriks and Hans-Hilger Ropers
 Human Molecular Genetics, 1996, Vol. 5, No. 1 pp51-59
-http://www.researchgate.net/publication/14414461_An_Animal_Model_for_Norrie_Disease_%28ND%29_Gene_Targeting_of_the_Mouse_Nd_Gene
 
 [5] "Betahistine Exerts a Dose-Dependent Effect on Cochlear Stria Vascularis Blood Flow in Guinea Pigs In Vivo”
 Fritz Ihler, Mattis Bertlich, Kariem Sharaf, Sebastian Strieth, Michael Strupp and      Martin Canis
@@ -80,7 +81,7 @@ June 20, 2012, DOI: 10.1371/journal.pone.0039086
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086
 
 #Acknowledgements
-This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this living document to breath.
+This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
 
 Professor Corne Kros http://www.sussex.ac.uk/profiles/1522
 
