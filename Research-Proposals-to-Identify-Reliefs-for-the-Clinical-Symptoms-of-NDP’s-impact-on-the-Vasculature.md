@@ -61,22 +61,22 @@ There is much that could be done.  Perhaps the most important piece of work in t
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292.
 
-<a name="2">2.</a> [![Warburg, 1966][External Icon](Missing Link) [![Warburg, 1966][PDF Icon]](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
+<a name="2">2.</a> “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
 M. Warburg.
 Acta Opthalmologica \[supplement\] (Kbh) 1966, 89 pp1-147.
 
-<a name="3">3.</a> [![de Silva, 1988](External Icon)](http://www.ncbi.nlm.nih.gov/pubmed/3342220) [![de Silva, 1988](PDF Icon)](../Papers/brjopthal00605-0064.pdf)] "Norrie's disease in an Asian family"
+<a name="3">3.</a> [![de Silva, 1988][External Icon]](http://www.ncbi.nlm.nih.gov/pubmed/3342220) [![de Silva, 1988][PDF Icon]](../Papers/brjopthal00605-0064.pdf) "Norrie's disease in an Asian family"
 DG Harendra de Silva and DBK de Silva.
 British Journal of Ophthalmology, 1988, 72, pp62-64.
 
 
 <a name="4">4.</a> [![Berger et al, 1996][External Icon]](
-http://hmg.oxfordjournals.org/content/5/1/51.long) [![Berger et al, 1996][PDF Icon]](../Papers/Hum. Mol. Genet.-1996-Berger-51-9.pdf)] "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."
+http://hmg.oxfordjournals.org/content/5/1/51.long) [![Berger et al, 1996][PDF Icon]](../Papers/Hum. Mol. Genet.-1996-Berger-51-9.pdf) "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."
 Wolfgang Berger, Dorien van de Pol, Dietmar Bächner, Frank Oerlemans, Huub Winkens, Horst Hameister, Bé Wieringa, Wiljan Hendriks and Hans-Hilger Ropers
 Human Molecular Genetics, 1996, Vol. 5, No. 1 pp51-59
 
 <a name="5">5.</a> [![Ihler et al, 2012][External Icon]](
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086) [![Ihler et al, 2012][PDF Icon]](../Papers/journal.pone.0039086.pdf)] "Betahistine Exerts a Dose-Dependent Effect on Cochlear Stria Vascularis Blood Flow in Guinea Pigs In Vivo”
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086) [![Ihler et al, 2012][PDF Icon]](../Papers/journal.pone.0039086.pdf) "Betahistine Exerts a Dose-Dependent Effect on Cochlear Stria Vascularis Blood Flow in Guinea Pigs In Vivo”
 Fritz Ihler, Mattis Bertlich, Kariem Sharaf, Sebastian Strieth, Michael Strupp and Martin Canis
 June 20, 2012, DOI: 10.1371/journal.pone.0039086
 
