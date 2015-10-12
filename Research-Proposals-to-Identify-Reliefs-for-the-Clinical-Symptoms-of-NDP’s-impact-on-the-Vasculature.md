@@ -20,13 +20,13 @@ It’s possible to envisage that the optic nerve remains intact in this process 
 #Hearing Loss
 Because the hearing deteriorates over time it seems reasonable to assume that this symptom differs from the retinal failures.  Where the ocular features are a function of the development of the eye, with retinas failing to form properly and the creation of retrolental gunk which clouds the vitreous, hearing performance is normal in early life, degenerating at variable pace over years.  Rehm et al, 2002<sup>[\[note 1\]](#1)</sup> and various underlying works by Berger show that when studying the interaction between the cochlea and its vasculature there are marked differences between mice modelling Norrie and their controls.  Anecdotal evidence suggests that hearing ability in impaired subjects varies acutely with hunger and blood pressure tablets.
 
-Wider conversations with the scientific hearing community yield the opportunity cross pollinate ideas from other diseases.  A conversation with Corne Kros of Sussex University brought attention to a study of Betahistine’s effect on the cochlea capillaries in guinea pigs [5].  This work shows a sigmoid increase in blood flow in the cochlea with dose.  This substantiates the application of Betahistine to Ménière’s Disease, a condition that causes degenerative hearing loss as well as tinnitus and attacks of vertigo.
+Wider conversations with the scientific hearing community yield the opportunity cross pollinate ideas from other diseases.  A conversation with Corne Kros of Sussex University brought attention to a study of Betahistine’s effect on the cochlea capillaries in guinea pigs<sup>[\[note 5\]](#5)</sup>.  This work shows a sigmoid increase in blood flow in the cochlea with dose.  This substantiates the application of Betahistine to Ménière’s Disease, a condition that causes degenerative hearing loss as well as tinnitus and attacks of vertigo.
 
 ##Hypotheses
-It ought to be possible to understand the degeneration of hearing as function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in [1] affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.  It is possible that the elasticity of the pipes (capillaries?) increases and affects delivery of blood to the smaller vessels.  This might be comparatively measurable by taking proxies from other avenues of research aimed at reducing vascular stiffness such as warfarin, statins, lysinapril, and the measures taken by body builders to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative. More probably, applications of Betahistine to Norrie mice in a specialisation of Rehm’s study could easily yield fruit for a very simple treatment.
+It ought to be possible to understand the degeneration of hearing as function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in Rehm et al, 20002<sup>[\[note 1\]](#1)</sup> affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.  It is possible that the elasticity of the pipes (capillaries?) increases and affects delivery of blood to the smaller vessels.  This might be comparatively measurable by taking proxies from other avenues of research aimed at reducing vascular stiffness such as warfarin, statins, lysinapril, and the measures taken by body builders to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative. More probably, applications of Betahistine to Norrie mice in a specialisation of Rehm’s study could easily yield fruit for a very simple treatment.
 
 #Cognitive Impairment
-Some clinical professionals take the anecdotal view that this symptom may be confused by lack of stimulation and education; that the symptom is environmental rather than a function of the disease.  The early literature, however, shows that impairment exists in a high proportion of sufferers [2].  Later studies report that the cognitive impairment may deteriorate over time in a similar manner to the hearing [3].
+Some clinical professionals take the anecdotal view that this symptom may be confused by lack of stimulation and education; that the symptom is environmental rather than a function of the disease.  The early literature, however, shows that impairment exists in a high proportion of sufferers<sup>[\[note 2\]](#2)</sup>.  Later studies report that the cognitive impairment may deteriorate over time in a similar manner to the hearing<sup>[\[note 3\]](#3)</sup>.
 
 ##Hypotheses
 A meta review of the literature covering the cognitive abilities of blind children with different root causes would establish the statistical significance of the relative frequency of cognitive impairment in Norrie sufferers.  Field work will be necessary to form coherent statistics describing the distribution of cognitive impairment within the ND subgroup.
@@ -52,23 +52,22 @@ There are also possibilities to identify secondary symptoms from other diseases 
 
 Lab work could investigate the wider degenerative properties of the disease and identify options for symptomatic treatment.  Correlations between blood pressure, hearing loss and erectile disfunction need to be discovered or disproved.  The paradoxes of where norrin shows up in the body need further explanation and the properties of the vasculature walls need to be explored for abnormality.
 
-Controlled mouse models of Norrie could be used to test some of these hypotheses, building on the reproducible work of Rehm et al.  An example might be the testing of Ménière’s disease treatments such as Betahistine on NDP mouse models.
+Controlled mouse models of Norrie could be used to test some of these hypotheses, building on the reproducible work of Rehm et al<sup>[\[note 1\]](#1)</sup>.  An example might be the testing of Ménière’s disease treatments such as Betahistine on NDP mouse models.
 
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
 #References
-<a name="1">1.</a> [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full) [![Rehm et al, 2002](https://commons.wikimedia.org/wiki/File%3ANew_internal_link.png](../Papers/jneurosci4286.full.pdf)] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease.”
+<a name="1">1.</a> [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.jneurosci.org/content/22/11/4286.full) [![Rehm et al, 2002](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png](../Papers/jneurosci4286.full.pdf)] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease.”
 Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292.
 
-<a name="2">2.</a> [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](Missing Link) [![Warburg, 1966](https://commons.wikimedia.org/wiki/File%3ANew_internal_link.png](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
+<a name="2">2.</a> [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](Missing Link) [![Warburg, 1966](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png](Missing Paper)] “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
 M. Warburg.
-Acta Opthalmologica [supplement] (Kbh) 1966, 89 pp1-147.
+Acta Opthalmologica \[supplement\] (Kbh) 1966, 89 pp1-147.
 
-[3] "Norrie’s disease in an Asian family"
-DG Harendra de Silva and DBK de Silva
-British Journal of Ophthalmology, 1988, 72, pp62-64
-http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1041368/pdf/brjopthal00605-0064.pdf
+<a name="3">3.</a> [![de Silva, 1988](https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png)](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC1041368/pdf/brjopthal00605-0064.pdf) [![de Silva, 1988](https://upload.wikimedia.org/wikipedia/commons/9/9f/New_internal_link.png](../Papers/brjopthal00605-0064.pdf)] "Norrie's disease in an Asian family"
+DG Harendra de Silva and DBK de Silva.
+British Journal of Ophthalmology, 1988, 72, pp62-64.
 
 [4] "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."
 Wolfgang Berger, Dorien van de Pol, Dietmar Bächner, Frank Oerlemans, Huub Winkens, Horst Hameister, Bé Wieringa, Wiljan Hendriks and Hans-Hilger Ropers
