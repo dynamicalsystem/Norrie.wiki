@@ -60,7 +60,7 @@ There are also possibilities to identify secondary symptoms from other diseases 
 
 Lab work could investigate the wider degenerative properties of the disease and identify options for symptomatic treatment.  Correlations between blood pressure, hearing loss and erectile disfunction need to be discovered or disproved.  The paradoxes of where norrin shows up in the body need further explanation and the properties of the vasculature walls need to be explored for abnormality.
 
-Controlled mouse models of Norrie could be used to test some of these hypotheses, building on the reproducible work of Rehm et al<sup>[\[note 1\]](#1)</sup>.  An example might be the testing of Ménière’s disease treatments such as Betahistine on NDP mouse models.
+Controlled mouse models of Norrie could be used to test some of these hypotheses, building on the reproducible work of Rehm et al<sup>[\[note 1\]](#1)</sup>.  An example might be the testing of Ménière’s disease treatments such as Betahistine on NDP mouse models.  More probably, perhaps, applying the work of Ohlner et al<sup>[\[note 6\]](#6)</sup> to the work of Rehm et al might rule in or out the treatment of secondary symptoms with regular doses of norrin.
 
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
