@@ -10,7 +10,7 @@ Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie
 - Peripheral venous insufficiency: vascular Varicose veins and leg ulcers
 
 #Blindness
-Typically blindness is bi-lateral from birth.  The vast number of sufferers have no light perception.  A very small number are born with a small amount of light perception.  This usually deteriorates shortly after birth leaving a tiny number with significant visual impairment while the rest are blind. This symptom starts with the development of the eye. The formation of the eye is incomplete with fibrous masses remaining in the vitreous and the retinas being left disorganised. Ophthalmic professionals have reported verbally that the weight of the extraneous cells pulls the retina off the back of the eye and this, combined with the opaque mass behind the lens, leaves no light perception possible.
+Typically blindness is bi-lateral from birth.  The vast number of sufferers have no light perception.  A very small number are born with a small amount of light perception.  This usually deteriorates shortly after birth leaving a tiny number with significant visual impairment while the rest are blind. This symptom starts with the development of the eye. The formation of the eye is incomplete with fibrous masses remaining in the vitreous and the retina being left disorganised. Ophthalmic professionals have reported verbally that the weight of the extraneous cells pulls the retina off the back of the eye and this, combined with the opaque mass behind the lens, leaves no light perception possible.
 
 As the eye ages secondary issues affecting its health emerge.  These include shrinkage, cataracts, and iris atrophy.
 
@@ -18,7 +18,9 @@ The root cause of all this is assumed to be an inhibition of the production of n
 
 ##Hypotheses
 By the time the eye problems are identified, at birth or soon after, 
-retinal dysplasia has already occurred. Consequently the probability of repairing the eye and returning sight to normality seems remote. However approaches that invest in bypassing the retina and stimulate the intact optic nerve by other means remains open. Also, using an alternate “imaging” technique such as echo-location [?] or tongue stimulation [?] might be another avenue to replace vision.  These applications, while headline grabbing, seem less important to maintaining quality of life than the protection of hearing.
+retinal dysplasia has already occurred. Consequently the probability of repairing the eye and returning sight to normality seems remote. However approaches that invest in bypassing the retina and stimulate the intact optic nerve by other means may remain open.
+
+Previous research[?] suggests that in a minority of patients with ocular-originating blindness the optical pathways remain intact and the optical cortex appears to be intact in all cases. Undertaking MRI to determine the state of the optic nerve in a portfolio of ND cases would show if this is worthwhile endeavour for Norrie subjects. Several studies have shown retention of function in the 'visual' areas of the brain in congenitally blind people. Research into other means of stimulating the visual pathways with alternative 'imaging' techniques such as soundscapes, echo-location<sup>[\[ref 7\]](#7</sup> or tongue stimulation[\[ref 8\]](#8</sup> could be instructive. 
 
 #Hearing Loss
 Because the hearing deteriorates over time, it seems reasonable to assume that the process differs from the retina.  Hearing performance is normal in early life, degenerating at variable pace over years.  Rehm et al, 2002<sup>[\[ref 1\]](#1)</sup> and various underlying works by Berger show that when studying the interaction between the cochlea and its vasculature there are marked differences between mice modelling Norrie and their controls. Verbal evidence from a Norrie subject at the 2015 Norrie Convention[?] suggests that hearing ability in impaired cases varies acutely with both hunger and blood pressure tablets.
@@ -35,10 +37,12 @@ More probably, applications of Betahistine to Norrie mice in a specialisation of
 Perhaps a more viable approach would be to find targeted therapies that work locally on the vasculature of the cochlea. It seems worth extending Rehm's approach to create a subset of NDP model mice with norrin treatments in the manner of Ohlner et al<sup>[\[ref 6\]](#6)</sup> to establish if the application of norrin could prevent hearing degeneration in NDP mutated subjects.
 
 #Cognitive Impairment
-Some clinical professionals take the anecdotal view that this symptom may be confused by lack of stimulation and education; that the symptom is environmental rather than a function of the disease.  The early literature, however, shows that impairment exists in a high proportion of subjects<sup>[\[ref 2\]](#2)</sup>.  Later studies report that the cognitive impairment may deteriorate over time in a similar manner to the hearing<sup>[\[ref 3\]](#3)</sup>.
+Some clinical professionals take the anecdotal view that this symptom may be confused by lack of stimulation and education; that the symptom is environmental rather than a function of the disease.  The early literature, however, shows that impairment exists in a high proportion of subjects<sup>[\[ref 2\]](#2)</sup>.  Later studies report that the cognitive impairment may deteriorate over time in a similar manner to the hearing<sup>[\[ref 3\]](#3)</sup>.  The obvious research for this aspect of ND lays in clearing up the basics.  There is little known or documented at the current time.
 
 ##Hypotheses
 A meta review of the literature covering the cognitive abilities of blind children with different root causes would establish the statistical significance of the relative frequency of cognitive impairment in Norrie cases. Field work will also be necessary to form coherent statistics describing the distribution of cognitive impairment within the ND subgroup.
+
+Given the vascular nature of the other symptoms in ND it seems likely that any cognitive impairment is also related to blood supply in the brain. Research into the blood supply to the brain in patients with ND with functional imaging may be feasible, and into possible ways of improving it. Does gene therapy have a role to play given that any impairment is gradual and likely to be related to lack of support from Norrin?
 
 #Erectile Dysfunction
 Workgroup & panel discussions at the 2015 NDA Conference, Boston MA[?] revealed that most ND cases do not experience erections. A small number procreate suggesting that the problem is either correctable or variable in nature. The literature scopes the presence of NDP to the neural layers of the retina, the brain, and the spiral ganglion and stria vascularis of the cochlea. Interestingly Berger 92[?] is cited by Rehm et al<sup>[\[ref 1\]](#1)</sup> as excluding the expression of the protein (norrin?) in the testes amongst the other major organs.
@@ -93,6 +97,17 @@ http://www.jneurosci.org/content/30/1/183.full) [![Ohlmann et al, 2010][PDF Icon
 Andreas Ohlmann, Roswitha Seitz, Barbara Braunger, David Seitz, Michael R. Bösl and Ernst R. Tamm 
 The Journal of Neuroscience, 6 January 2010, 30(1): 183-193; doi: 10.1523/JNEUROSCI.3210-09.2010
 
+<a name="7">7.</a> [![Peter Foster, 2015][External Icon]](
+http://www.telegraph.co.uk/news/worldnews/northamerica/usa/11481659/Real-life-Batman-uses-echoes-to-navigate-without-sight.html)
+"Real-life 'Batman' uses echoes to navigate without sight"
+Peter Foster, Washington
+The Telegraph, 19 March, 2015.
+
+<a name="8">8.</a> [![Mandy Kendrick, 2009][External Icon]](http://www.scientificamerican.com/article/device-lets-blind-see-with-tongues/)
+"Tasting the Light: Device Lets the Blind 'See' with Their Tongues"
+[Mandy Kendrick](http://www.scientificamerican.com/author/mandy-kendrick)
+Scientific American, August 13, 2009.
+
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
 
@@ -102,7 +117,7 @@ This paper is the work of laypeople, the mother and father of a boy with Norrie.
 
 [Professor Wolfgang Berger](http://www.medmolgen.uzh.ch/team/cvwb.html) has assisted us in understanding many of the basics of this disease over years of work and communication.  His original research has defined much of what we understand about the visual symptoms and paved the way for research into other areas.
 
-Aled Rowlands, a retired ENT specialist, made the connection between the hypothesis that Ménière's disease may have blood pressure at its root and the possibility that sudden onset sensorineural hearing loss may provide avenues for learning.
+Aled Rowlands, a retired ENT specialist, made the connection between the hypothesis that Ménière's disease may have blood pressure at its root and the possibility that sudden onset sensorineural hearing loss may provide avenues for learning.  He's also provided many encouraging edits and contributed heavily towards structuring the hypotheses into actionable research proposals.
 
 Kathy Simms
 
