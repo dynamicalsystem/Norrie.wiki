@@ -8,7 +8,7 @@ Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie
 - Deafness, deteriorating from variable age at variable rate.
 - Cognitive Impairment, varying from none to profound
 - Erectile dysfunction, varying in extent
-- Peripherl venous insufficiency: vascular Varicose veins and leg ulcers
+- Peripheral venous insufficiency: vascular Varicose veins and leg ulcers
 
 #Blindness
 Typically blindness is bi-lateral from birth.  The vast number of sufferers have no light perception.  A very small number are born with a small amount of light perception.  This usually deteriorates shortly after birth leaving a tiny number with significant visual impairment. This symptom starts with the development of the eye.  The formation of the eye is incomplete with fibrous masses remaining in the vitreous and the retinas being disorganised.  Anecdotally, the weight of the extraneous cells pulls the retina off the back of the eye and this combined with the opaque mass behind the lens leaves no light perception possible.
