@@ -23,7 +23,7 @@ retinal dysplasia has already occurred. Consequently the probability of repairin
 #Hearing Loss
 Because the hearing deteriorates over time, it seems reasonable to assume that the process differs from the retina.  Hearing performance is normal in early life, degenerating at variable pace over years.  Rehm et al, 2002<sup>[\[ref 1\]](#1)</sup> and various underlying works by Berger show that when studying the interaction between the cochlea and its vasculature there are marked differences between mice modelling Norrie and their controls. Verbal evidence from a Norrie subject at the 2015 Norrie Convention[?] suggests that hearing ability in impaired cases varies acutely with both hunger and blood pressure tablets.
 
-Wider conversations with the scientific hearing community yield the opportunity cross pollinate ideas from other diseases.  A conversation with Corne Kros of Sussex University brought attention to a study of Betahistine’s effect on the cochlea capillaries in guinea pigs<sup>[\[ref 5\]](#5)</sup>.  This work shows a sigmoid increase in blood flow in the cochlea with Betahistine's dose. This substantiates the application of Betahistine to Ménière’s Disease, a condition that causes degenerative hearing loss as well as tinnitus and attacks of vertigo.
+Wider conversations with the scientific hearing community yield the opportunity cross pollinate ideas from other diseases.  A conversation with Corné Kros of Sussex University brought attention to a study of Betahistine’s effect on the cochlea capillaries in guinea pigs<sup>[\[ref 5\]](#5)</sup>.  This work shows a sigmoid increase in blood flow in the cochlea with Betahistine's dose. This substantiates the application of Betahistine to Ménière’s Disease, a condition that causes degenerative hearing loss as well as tinnitus and attacks of vertigo.
 
 ##Hypotheses
 It ought to be possible to understand the degeneration of hearing as a function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in Rehm et al, 20002<sup>[\[ref 1\]](#1)</sup> affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.  It is possible that the elasticity of the pipes (capillaries?) increases and affects delivery of blood to the smaller vessels.  This might be comparatively measurable by taking proxies from other avenues of research aimed at reducing vascular stiffness such as warfarin, statins, lysinapril, and the measures taken by body builders to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative. More probably, applications of Betahistine to Norrie mice in a specialisation of Rehm’s study could easily provide respite for a very simple treatment. The potential problem with such therapeutic approaches is that they are likely to be systemic and not specific to the vascular arrangement of the cochlea. Perhaps a more viable approach would be to find targeted therapies that work locally on the vasculature of the cochlea. It seems worth extending Rehm's approach to create a subset of NDP model mice with norrin treatments in the manner of Ohlner et al<sup>[\[ref 6\]](#6)</sup> to establish if the application of norrin could prevent hearing degeneration in NDP mutated subjects.
@@ -90,15 +90,17 @@ The Journal of Neuroscience, 6 January 2010, 30(1): 183-193; doi: 10.1523/JNEURO
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
 
-Professor Corne Kros http://www.sussex.ac.uk/profiles/1522
+Ramzi Kilani has provided the first revisions to this paper on GitHub. He has improved the factual basis of the work and made it more easily read by the medical professional.
 
-Professor Wolfgang Berger
+[Professor Corné Kros](http://www.sussex.ac.uk/profiles/1522) has given selflessly of his time and drew attention to Norrie Disease's hearing connections with Ushers Disease and Ménière’s Disease, pointing out ways in which learning could be applied.
+
+Professor Wolfgang Berger has assisted us in understanding many of the basics of this disease over years of work and communication.  His original research has defined much of what we understand about the visual symptoms and paved the way for research into other areas.
 
 Kathy Simms
 
 Aled Rowlands
 
-Ramzi Kilani
+
 
 [PDF Icon]: https://upload.wikimedia.org/wikipedia/commons/2/23/Icons-mini-file_acrobat.gif
 [External Icon]: https://upload.wikimedia.org/wikipedia/commons/6/64/Icon_External_Link.png
