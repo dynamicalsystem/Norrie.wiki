@@ -1,4 +1,4 @@
-2015, Simon Horrobin and Wendy Horrobin
+2015, Simon and Wendy Horrobin
 ***
 #Introduction & Background
 Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie Disease Pseudiglioma or NDP, is either mutated or suffers deletions. The gene provides instructions to a protein called norrin. The norrin protein is thought to regulate the vascularization of the retina, cochlea, and other systems. Interference with the norrin protein affects the systems and the development and health of supporting structures. The symptoms arising from this disease include:
@@ -90,11 +90,11 @@ The Journal of Neuroscience, 6 January 2010, 30(1): 183-193; doi: 10.1523/JNEURO
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
 
-Ramzi Kilani has provided the first revisions to this paper on GitHub. He has improved the factual basis of the work and made it more easily read by the medical professional.
+[Associate Professor Ramzi Kilani](http://www.istisharihospital.com/specialties-services/find-a-doctor/pediatrics/ramzi-a-kilani-m-d-m-sc-f-a-a-p-associate-professor-of-pediatrics.html) has provided the first revisions to this paper on GitHub. He has improved the factual basis of the work and made it more easily read by medical professionals.
 
 [Professor Corné Kros](http://www.sussex.ac.uk/profiles/1522) has given selflessly of his time and drew attention to Norrie Disease's hearing connections with Ushers Disease and Ménière’s Disease, pointing out ways in which learning could be applied.
 
-Professor Wolfgang Berger has assisted us in understanding many of the basics of this disease over years of work and communication.  His original research has defined much of what we understand about the visual symptoms and paved the way for research into other areas.
+[Professor Wolfgang Berger](http://www.medmolgen.uzh.ch/team/cvwb.html) has assisted us in understanding many of the basics of this disease over years of work and communication.  His original research has defined much of what we understand about the visual symptoms and paved the way for research into other areas.
 
 Kathy Simms
 
