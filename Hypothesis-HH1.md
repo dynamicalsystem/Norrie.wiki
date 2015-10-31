@@ -1,10 +1,10 @@
-#Research Hypothesis
+###Research Hypothesis
 Treating ND model mice with norrin inhibits hearing degeneration because ND subjects cannot produce 
 
-#Null Hypothesis
+###Null Hypothesis
 There is no dose of norrin that reduces the probability of hearing degeneration in Norrie Disease model mice
 
-#Research Proposal
+###Research Proposal
 This study will create n subgroups of ND model mice. The first will act as a control to the findings of Rehm 2002.  Their hearing loss will follow the same trajectory as the ND models in that paper. The remainder will be split into treatment groups which shall have different doses of norin applied to them. Hearing loss in the treatment groups shall be measured relative to the control group.  One of two outcomes are expected:
 1. There will be no material difference between hearing degeneration in any of the treatment groups and the control group.  This will establish that the introduction of norrin into ND subjects does not re-enable the normal vascularisation of the cochlea, accepting the null hypothesis.
 2. There will be material reduction to the expected degeneration of hearing in some of the treatment groups, rejecting the null hypothesis.
