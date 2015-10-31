@@ -38,17 +38,17 @@ Perhaps a more viable approach would be to find targeted therapies that work loc
 
 Genetic 
 
-##Hypothesis H.1
-###The application of norrin to ND model mice will show inhibition of hearing decay.
+###Hypothesis H.1
+####The application of norrin to ND model mice will show inhibition of hearing decay.
 This study will create n subgroups of ND model mice. The first will act as a control to the findings of Rehm 2002.  Their hearing loss will follow the same trajectory as the ND models in that paper. The remainder will be split into treatment groups which have different doses of norin applied to them. Hearing loss in the treatment groups will be measured relative to the control group.  One of two outcomes are expected:
 1. There will be no material difference between hearing degeneration in any of the treatment groups and the control group.  This will establish that the introduction of norrin into ND subjects does not re-enable the normal vascularisation of the cochlea.
 2. There will be material 
-###Risks
+####Risks
 The population size of the sub groups needs to account for the variability of hearing degeneration.
 The duration of the test needs to be enough to establish a high certainty of hearing degeneration in order to avoid false positives.
-###Benefits
+####Benefits
 The obvious benefit 
-###Wider applications
+####Wider applications
 
 
 #Cognitive Impairment
