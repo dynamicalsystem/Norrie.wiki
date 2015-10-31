@@ -1,4 +1,4 @@
-2015, Simon and Wendy Horrobin
+2015, Simon and Wendy Horrobin, Ramzi Kilani and Aled Rowlands
 ***
 #Introduction & Background
 Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie Disease Pseudiglioma or NDP, is either mutated or suffers deletions. The gene provides instructions to a protein called norrin. The norrin protein is thought to regulate the vascularization of the retina, cochlea, and other systems. Interference with the norrin protein affects the systems and the development and health of supporting structures. The symptoms arising from this disease include:
@@ -30,13 +30,16 @@ Wider conversations with the scientific hearing community yield the opportunity 
 Further conversations with Aled Rowlands revealed that a relatively common hearing disease, sudden onset sensorineural hearing loss, is currently thought to be vascular in cause; a sudden reduction in blood pressure means that flow is restricted through the endartery which feeds the ear.  This implies that the limiting of blood supply is enough to impair hearing and which maybe enough to inspire jumping off points for asking questions about the cause of hearing degeneration from Norrie Disease.
 
 ##Hypotheses
+
+[HH1 - The application of norrin to ND model mice.](https://github.com/DynamicalSystem/Norrie/wiki/Hypothesis-HH1)  
+
 It ought to be possible to understand the degeneration of hearing as a function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in Rehm et al, 2002<sup>[\[ref 1\]](#1)</sup> affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.  It is possible that the elasticity of the pipes (capillaries?) increases and affects delivery of blood to the smaller vessels.  This might be comparatively measurable by taking proxies from other avenues of research aimed at reducing vascular constriction such as warfarin, statins, lysinapril, and the vasodilation measures used by body builders and athletes to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative, or even be as simple as nitric oxide supplements.
 
 More probably, applications of Betahistine to Norrie mice in a specialisation of Rehm’s study could easily prove respite for a very simple treatment.  The potential problem with such therapeutic approaches is that they are likely to be systemic and not specific to the vascular arrangement of the cochlea. More specific treatments might emerge from learnings taken from sudden onset sensorineural hearing loss and could include the application of vasodilators and oxygen therapy to Norrie Disease model mice.
 
 Perhaps a more viable approach would be to find targeted therapies that work locally on the vascularisation of the cochlea. It seems worth extending Rehm's approach to create a subset of NDP model mice with norrin treatments in the manner of Ohlner et al<sup>[\[ref 6\]](#6)</sup> to establish if the application of norrin could prevent hearing degeneration in NDP mutated subjects.
 
-Genetic 
+Gene therapies such as those involving stem cells need to be investigated and either ruled out or progressed as experiments.
 
 #Cognitive Impairment
 Some clinical professionals take the anecdotal view that this symptom may be confused by lack of stimulation and education; that the symptom is environmental rather than a function of the disease.  The early literature, however, shows that impairment exists in a high proportion of subjects<sup>[\[ref 2\]](#2)</sup>.  Later studies report that the cognitive impairment may deteriorate over time in a similar manner to the hearing<sup>[\[ref 3\]](#3)</sup>.  The obvious research for this aspect of ND lays in clearing up the basics.  There is little known or documented at the current time.
