@@ -14,6 +14,10 @@ The goals of this work are to
  + Create a collection of information about symptom frequency and degeneration rates  
 
 #Scope
+Things that we will explicitly do include:
+* Setting up funding
+* Form partnerships with research organisations
+* 
 
 #Approach
 
