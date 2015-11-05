@@ -15,11 +15,18 @@ The goals of this work are to
 
 #Scope
 Things that we will explicitly do include:
-* Setting up funding
+* Set up funding
 * Form partnerships with research organisations
+* Assist with the collaborative design of research programmes
+* Create patient lists
+* Reporting on Research Progress
+
+Things that we will not do include
 * 
 
 #Approach
+## Funding
+
 
 #Constraints
 
@@ -30,4 +37,5 @@ Things that we will explicitly do include:
 #Issues
 
 #Assumptions
-
+## Funding
+We assume that a research project will cost in the region of £50,000 per annum to cover one post graduate researcher and the materials they need.
