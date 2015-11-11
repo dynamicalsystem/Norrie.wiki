@@ -1,5 +1,5 @@
 #Background
-This wiki describes a programme of work aimed at moving Norrie Disease forwards.  Norrie Disease is especially cruel because it not only causes blindness from birth but also degenerative hearing loss from the teenage years onwards.  Not much is known about this aspect of the disease but it has the most devastating impact on patients as they lose another sense at a time where learning and listening is most crucial.
+This wiki describes a programme of work aimed at moving Norrie Disease forwards.  Norrie Disease is especially cruel because it not only causes blindness from birth but also degenerative hearing loss from childhood onwards.  Not much is known about this aspect of the disease but it has the most devastating impact on patients as they lose another sense at a time where learning and listening is most crucial.
 
 #Objectives
 The goals of this work are to
