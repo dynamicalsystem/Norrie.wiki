@@ -122,7 +122,7 @@ This paper is the work of laypeople, the mother and father of a boy with Norrie.
 
 [Professor Wolfgang Berger](http://www.medmolgen.uzh.ch/team/cvwb.html) has assisted us in understanding many of the basics of this disease over years of work and communication.  His original research has defined much of what we understand about the visual symptoms and paved the way for research into other areas.
 
-Aled Rowlands, a retired ENT specialist, made the connection between the hypothesis that Ménière's disease may have blood pressure at its root and the possibility that sudden onset sensorineural hearing loss may provide avenues for learning.  He's also provided many encouraging edits and contributed heavily towards structuring the hypotheses into actionable research proposals.
+Aled Rowlands, a retired GP with a special interest in ENT, has given advice on the medical aspects of this work.
 
 Kathy Simms
 
