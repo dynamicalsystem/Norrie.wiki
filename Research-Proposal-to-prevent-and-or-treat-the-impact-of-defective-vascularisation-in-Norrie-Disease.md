@@ -1,4 +1,4 @@
-2015, Simon and Wendy Horrobin, Ramzi Kilani and Aled Rowlands
+2015, Simon and Wendy Horrobin, Ramzi Kilani
 ***
 #Introduction & Background
 Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie Disease Pseudiglioma or NDP, is either mutated or suffers deletions. The gene provides instructions to a protein called norrin. The norrin protein is thought to regulate the vascularization of the retina, cochlea, and other systems. Interference with the norrin protein affects the systems and the development and health of supporting structures. The symptoms arising from this disease include:
