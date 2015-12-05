@@ -75,42 +75,42 @@ Controlled mouse models of Norrie Disease could be used to test some of these hy
 There is much that could be done.  Perhaps the most important piece of work in the immediate future is to structure this work into a programme which delivers the highest probability of success.
 
 #References
-<a name="1">1.</a> [![Rehm et al, 2002][External Icon]](http://www.jneurosci.org/content/22/11/4286.full) [![Rehm et al, 2002][PDF Icon]](../Papers/jneurosci4286.full.pdf)] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease.”
-Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.
+<a name="1">1.</a> [![Rehm et al, 2002][External Icon]](http://www.jneurosci.org/content/22/11/4286.full) [![Rehm et al, 2002][PDF Icon]](../Papers/jneurosci4286.full.pdf)] "Vascular Defects and Sensorineural Deafness in a Mouse Model of Norrie Disease.”  
+Heidi L. Rehm, Duan-Sun Zhang, M. Christian Brown, Barbara Burgess, Chris Halpin, Wolfgang Berger, Cynthia C. Morton, David P. Corey, and Zheng-Yi Chen.  
 The Journal of Neuroscience, 1 June 2002, 22(11): 4286-4292.
 
-<a name="2">2.</a> [![Warburg, 1966][External Icon]](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2788.1968.tb00264.x/abstract) “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"
-M. Warburg.
+<a name="2">2.</a> [![Warburg, 1966][External Icon]](http://onlinelibrary.wiley.com/doi/10.1111/j.1365-2788.1968.tb00264.x/abstract) “Norrie’s Disease, a congenital progressive oculo-accoustico-cerebral degeneration"  
+M. Warburg.  
 Acta Opthalmologica \[supplement\] (Kbh) 1966, 89 pp1-147.
 
-<a name="3">3.</a> [![de Silva, 1988][External Icon]](http://www.ncbi.nlm.nih.gov/pubmed/3342220) [![de Silva, 1988][PDF Icon]](../Papers/brjopthal00605-0064.pdf) "Norrie's disease in an Asian family"
-DG Harendra de Silva and DBK de Silva.
+<a name="3">3.</a> [![de Silva, 1988][External Icon]](http://www.ncbi.nlm.nih.gov/pubmed/3342220) [![de Silva, 1988][PDF Icon]](../Papers/brjopthal00605-0064.pdf) "Norrie's disease in an Asian family"  
+DG Harendra de Silva and DBK de Silva.  
 British Journal of Ophthalmology, 1988, 72, pp62-64.
 
 <a name="4">4.</a> [![Berger et al, 1996][External Icon]](
-http://hmg.oxfordjournals.org/content/5/1/51.long) [![Berger et al, 1996][PDF Icon]](../Papers/Hum. Mol. Genet.-1996-Berger-51-9.pdf) "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."
-Wolfgang Berger, Dorien van de Pol, Dietmar Bächner, Frank Oerlemans, Huub Winkens, Horst Hameister, Bé Wieringa, Wiljan Hendriks and Hans-Hilger Ropers
+http://hmg.oxfordjournals.org/content/5/1/51.long) [![Berger et al, 1996][PDF Icon]](../Papers/Hum. Mol. Genet.-1996-Berger-51-9.pdf) "An animal model for Norrie disease (ND): gene targeting of the mouse ND gene."  
+Wolfgang Berger, Dorien van de Pol, Dietmar Bächner, Frank Oerlemans, Huub Winkens, Horst Hameister, Bé Wieringa, Wiljan Hendriks and Hans-Hilger Ropers  
 Human Molecular Genetics, 1996, Vol. 5, No. 1 pp51-59
 
 <a name="5">5.</a> [![Ihler et al, 2012][External Icon]](
-http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086) [![Ihler et al, 2012][PDF Icon]](../Papers/journal.pone.0039086.pdf) "Betahistine Exerts a Dose-Dependent Effect on Cochlear Stria Vascularis Blood Flow in Guinea Pigs In Vivo”
-Fritz Ihler, Mattis Bertlich, Kariem Sharaf, Sebastian Strieth, Michael Strupp and Martin Canis
+http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0039086) [![Ihler et al, 2012][PDF Icon]](../Papers/journal.pone.0039086.pdf) "Betahistine Exerts a Dose-Dependent Effect on Cochlear Stria Vascularis Blood Flow in Guinea Pigs In Vivo”  
+Fritz Ihler, Mattis Bertlich, Kariem Sharaf, Sebastian Strieth, Michael Strupp and Martin Canis  
 June 20, 2012, DOI: 10.1371/journal.pone.0039086
 
 <a name="6">6.</a> [![Ohlmann et al, 2010][External Icon]](
-http://www.jneurosci.org/content/30/1/183.full) [![Ohlmann et al, 2010][PDF Icon]](../Papers/jneurosci183.full.pdf) "Norrin Promotes Vascular Regrowth after Oxygen-Induced Retinal Vessel Loss and Suppresses Retinopathy in Mice"
-Andreas Ohlmann, Roswitha Seitz, Barbara Braunger, David Seitz, Michael R. Bösl and Ernst R. Tamm 
+http://www.jneurosci.org/content/30/1/183.full) [![Ohlmann et al, 2010][PDF Icon]](../Papers/jneurosci183.full.pdf) "Norrin Promotes Vascular Regrowth after Oxygen-Induced Retinal Vessel Loss and Suppresses Retinopathy in Mice"  
+Andreas Ohlmann, Roswitha Seitz, Barbara Braunger, David Seitz, Michael R. Bösl and Ernst R. Tamm  
 The Journal of Neuroscience, 6 January 2010, 30(1): 183-193; doi: 10.1523/JNEUROSCI.3210-09.2010
 
 <a name="7">7.</a> [![Peter Foster, 2015][External Icon]](
 http://www.telegraph.co.uk/news/worldnews/northamerica/usa/11481659/Real-life-Batman-uses-echoes-to-navigate-without-sight.html)
-"Real-life 'Batman' uses echoes to navigate without sight"
-Peter Foster, Washington
+"Real-life 'Batman' uses echoes to navigate without sight"  
+Peter Foster, Washington  
 The Telegraph, 19 March, 2015.
 
 <a name="8">8.</a> [![Mandy Kendrick, 2009][External Icon]](http://www.scientificamerican.com/article/device-lets-blind-see-with-tongues/)
-"Tasting the Light: Device Lets the Blind 'See' with Their Tongues"
-[Mandy Kendrick](http://www.scientificamerican.com/author/mandy-kendrick)
+"Tasting the Light: Device Lets the Blind 'See' with Their Tongues"  
+[Mandy Kendrick](http://www.scientificamerican.com/author/mandy-kendrick)  
 Scientific American, August 13, 2009.
 
 <a name="9">9.</a> [![Martin Breitenseher, 1998][External Icon]](http://link.springer.com/article/10.1007/s002340050616#page-1)
@@ -121,7 +121,7 @@ Diagnostic Neuroradiology Volume 40 pp424-427
 <a name="10">10.</a> [![GK Aguirre, ????][External Icon]](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040230)
 "Canine and human visual cortex intact and responsive despite early retinal blindness"  
 Geoffrey K Aguirre, András M Komáromy, Artur V Cideciyan, David H Brainard, Tomas S Aleman, Alejandro J Roman, Brian B Avants, James C Gee, Marc Korczykowski, William W Hauswirth, Gregory M Acland, Gustavo D Aguirre  
-PLOS med4(6): e230
+DOI: 10.1371/journal.pmed.0040230
 
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
