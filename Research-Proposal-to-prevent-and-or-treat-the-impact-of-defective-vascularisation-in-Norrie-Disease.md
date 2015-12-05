@@ -1,7 +1,7 @@
 2015, Simon and Wendy Horrobin, Ramzi Kilani
 ***
 #Introduction & Background
-Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie Disease Pseudiglioma or NDP, is either mutated or suffers deletions. The gene provides instructions to a protein called norrin. The norrin protein is thought to regulate the vascularization of the retina, cochlea, and other systems. Interference with the norrin protein affects the systems and the development and health of supporting structures. The symptoms arising from this disease include:
+Norrie Disease is an X-linked recessive genetic disorder in which a gene, Norrie Disease Pseudiglioma or NDP, is either mutated or suffers deletions. The gene provides instructions to a protein called norrin. The norrin protein is thought to regulate the vascularisation of the retina, cochlea, and other systems. Interference with the norrin protein affects the systems and the development and health of supporting structures. The symptoms arising from this disease include:
 
 - Blindness, usually from birth.
 - Deafness, deteriorating from variable age at variable rate.
@@ -20,7 +20,7 @@ The root cause of all this is assumed to be an inhibition of the production of n
 By the time the eye problems are identified, at birth or soon after, 
 retinal dysplasia has already occurred. Consequently the probability of repairing the eye and returning sight to normality seems remote. However approaches that invest in bypassing the retina and stimulate the intact optic nerve by other means may remain open.
 
-Previous research[?] suggests that in a minority of patients with ocular-originating blindness the optical pathways remain intact and the optical cortex appears to be intact in all cases. Undertaking MRI to determine the state of the optic nerve in a portfolio of ND cases would show if this is worthwhile endeavour for Norrie subjects. Several studies have shown retention of function in the 'visual' areas of the brain in congenitally blind people. Research into other means of stimulating the visual pathways with alternative 'imaging' techniques such as soundscapes, echo-location<sup>[\[ref 7\]](#7</sup> or tongue stimulation[\[ref 8\]](#8</sup> could be instructive. 
+Previous research<sup>[\[ref 9\]](#9</sup> suggests that in a minority of patients with ocular-originating blindness the optical pathways remain intact and the optical cortex appears to be intact in all cases. Undertaking MRI to determine the state of the optic nerve in a portfolio of ND cases would show if this is worthwhile endeavour for Norrie subjects. Several studies have shown retention of function in the 'visual' areas of the brain in congenitally blind people. Research into other means of stimulating the visual pathways with alternative 'imaging' techniques such as soundscapes, echo-location<sup>[\[ref 7\]](#7</sup> or tongue stimulation[\[ref 8\]](#8</sup> could be instructive. 
 
 #Hearing Loss
 Because the hearing deteriorates over time, it seems reasonable to assume that the process differs from the retina.  Hearing performance is normal in early life, degenerating at variable pace over years.  Rehm et al, 2002<sup>[\[ref 1\]](#1)</sup> and various underlying works by Berger show that when studying the interaction between the cochlea and its vasculature there are marked differences between mice modelling Norrie and their controls. Verbal evidence from a Norrie subject at the 2015 Norrie Convention[?] suggests that hearing ability in impaired cases varies acutely with both hunger and blood pressure tablets.
@@ -109,6 +109,11 @@ Peter Foster, Washington
 The Telegraph, 19 March, 2015.
 
 <a name="8">8.</a> [![Mandy Kendrick, 2009][External Icon]](http://www.scientificamerican.com/article/device-lets-blind-see-with-tongues/)
+"Tasting the Light: Device Lets the Blind 'See' with Their Tongues"
+[Mandy Kendrick](http://www.scientificamerican.com/author/mandy-kendrick)
+Scientific American, August 13, 2009.
+
+<a name="9">9.</a> [![Mandy Kendrick, 2009][External Icon]](http://www.scientificamerican.com/article/device-lets-blind-see-with-tongues/)
 "Tasting the Light: Device Lets the Blind 'See' with Their Tongues"
 [Mandy Kendrick](http://www.scientificamerican.com/author/mandy-kendrick)
 Scientific American, August 13, 2009.
