@@ -27,13 +27,15 @@ Because the hearing deteriorates over time, it seems reasonable to assume that t
 
 Wider conversations with the scientific hearing community yield the opportunity cross pollinate ideas from other diseases.  A conversation with Corné Kros of Sussex University brought attention to a study of Betahistine’s effect on the cochlea capillaries in guinea pigs<sup>[\[ref 5\]](#5)</sup>.  This work shows a sigmoid increase in blood flow in the cochlea with Betahistine's dose. This substantiates the application of Betahistine to Ménière’s Disease, a condition that causes degenerative hearing loss as well as tinnitus and attacks of vertigo.
 
-Further conversations with Aled Rowlands revealed that a relatively common hearing disease, sudden onset sensorineural hearing loss, is currently thought to be vascular in cause; a sudden reduction in blood pressure means that flow is restricted through the endartery which feeds the ear.  This implies that the limiting of blood supply is enough to impair hearing and which maybe enough to inspire jumping off points for asking questions about the cause of hearing degeneration from Norrie Disease.
+Further conversations with Aled Rowlands revealed that the condition of 'sudden onset sensorineural hearing loss', recognised for many years, is possibly due to a vascular cause; a sudden reduction in blood flow through the endartery that supplies the inner ear.  This implies that the limiting of blood supply is enough to impair hearing and which maybe enough to inspire jumping off points for asking questions about the cause of hearing degeneration from Norrie Disease.
 
 ##Hypotheses
 
 [HH1 - The application of norrin to ND model mice.](https://github.com/DynamicalSystem/Norrie/wiki/Hypothesis-HH1)  
 
-It ought to be possible to understand the degeneration of hearing as a function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in Rehm et al, 2002<sup>[\[ref 1\]](#1)</sup> affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.  It is possible that the elasticity of the pipes (capillaries?) increases and affects delivery of blood to the smaller vessels.  This might be comparatively measurable by taking proxies from other avenues of research aimed at reducing vascular constriction such as warfarin, statins, lysinapril, and the vasodilation measures used by body builders and athletes to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative, or even be as simple as nitric oxide supplements.
+It ought to be possible to understand the degeneration of hearing as a function of the cochlea/vasculature interaction and propose treatments which either reduce the probability of hearing impairment or delay its onset.  Starting points would include understanding the mechanism by which the deteriorating blood vessels described in Rehm et al, 2002<sup>[\[ref 1\]](#1)</sup> affect the hearing.  Research into the structure of the blood vessel walls and simple tests of blood pressure might bear fruit.
+
+It is possible that the elasticity of the small blood vessels increases and affects the flow of blood to the capillaries.  This might be comparatively measurable by taking proxies from other avenues of research aimed at improving vascular flow such as drugs producing vasodilatation and measures used by body builders and athletes to improve oxygen flow.  Options for clinical treatment may include Viagra or a tailored derivative, or even be as simple as nitric oxide supplements.
 
 More probably, applications of Betahistine to Norrie mice in a specialisation of Rehm’s study could easily prove respite for a very simple treatment.  The potential problem with such therapeutic approaches is that they are likely to be systemic and not specific to the vascular arrangement of the cochlea. More specific treatments might emerge from learnings taken from sudden onset sensorineural hearing loss and could include the application of vasodilators and oxygen therapy to Norrie Disease model mice.
 
@@ -58,9 +60,9 @@ A social science approach of interviews with subjects and their families could i
 #Conclusions
 The heavy focus on the eyes in the study of this disease has been extremely useful in enabling the targeting of research and gaining an understanding of the primary feature.  In reviewing the ophthalmic literature it is plain that the researchers note other features of the disease which are less well researched and, when combined with blindness, their degenerative nature is even more impactful to the lives of the subjects.
 
-What seems clear now is that the focus of research needs to move away from the disease's ophthalmic properties towards the vasculature aspects and secondary symptoms.  Research in these areas should yield bounty for the behaviour of blood vessels with a broad range of applicable benefits, not least the treatment of the degenerative symptoms of Norrie Disease.
+What seems clear now is that the focus of research needs to move away from the disease's ophthalmic properties towards the vasculature aspects and secondary symptoms.  Research in these areas should yield bounty for the behaviour of blood vessels with a broad range of applicable benefits, not least the treatment of the degenerative symptoms of Norrie Disease.  Of most interest for the patients is research into hearing and there are a number of paths to follow which would benefit both the patient community and the wider scientific body of knowledge.
 
-A fresh review of the literature with this in mind would yield a number of avenues for research.
+As lack of norrin seems the likely cause of all the vascular events in ND, can gene therapy encourage cells to start producing norrin? This is particularly relevant to the progressive symptoms of deafness, cognitive impairment and erectile dysfunction. Gene therapy has already been successful in treating other diseases caused by gene mutations such as choroideremia<sup>[\[ref 11\]](#11)</sup> and Leber's congenital amaurosis.<sup>[\[ref 10\]](#10)</sup>
 
 Field work interviewing the subjects would allow better understanding of the behaviour of the degenerative features - their rate of change, their distribution and their correlation between one another. An example might be the correlation between erectile dysfunction and hearing impairment.
 
@@ -119,9 +121,15 @@ Martin Breitenseher, F Uhl, D Prayer Wimberger, L Deecke, S Trattnig, J Kramer.
 Diagnostic Neuroradiology Volume 40 pp424-427
 
 <a name="10">10.</a> [![GK Aguirre, ????][External Icon]](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040230)
-"Canine and human visual cortex intact and responsive despite early retinal blindness"  
+"Canine and human visual cortex intact and responsive despite early retinal blindness."  
 Geoffrey K Aguirre, András M Komáromy, Artur V Cideciyan, David H Brainard, Tomas S Aleman, Alejandro J Roman, Brian B Avants, James C Gee, Marc Korczykowski, William W Hauswirth, Gregory M Acland, Gustavo D Aguirre  
 DOI: 10.1371/journal.pmed.0040230
+
+<a name="11">11.</a> [![GK Aguirre, ????][External Icon]](http://dx.doi.org/10.1016/S0140-6736(13)62117-0)
+"Retinal gene therapy in patients with choroideremia."  
+Prof Robert E MacLaren, Dr Markus Groppe PhD, Dr Alun R Barnard, Dr Charles L Cottriall, Dr Tanya Tolmachova, Prof Len Seymour, Dr K Reed Clark, Prof Matthew J During, Prof Frans P M Cremers, Prof Graeme C M Black, Prof Andrew J Lotery, Dr Susan M Downes, Prof Andrew R Webster, Prof Miguel C Seabra  
+The Lancet, Volume 383, No. 9923, p1129–1137, 29 March 2014
+DOI: http://dx.doi.org/10.1016/S0140-6736(13)62117-0
 
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
