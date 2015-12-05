@@ -114,12 +114,14 @@ The Telegraph, 19 March, 2015.
 Scientific American, August 13, 2009.
 
 <a name="9">9.</a> [![Martin Breitenseher, 1998][External Icon]](http://link.springer.com/article/10.1007/s002340050616#page-1)
-"Morphological dissociation between visual pathways and cortex: MRI of visually-deprived patients with congenital peripheral blindness"
-Martin Breitenseher, F Uhl, D Prayer Wimberger, L Deecke, S Trattnig, J Kramer
+"Morphological dissociation between visual pathways and cortex: MRI of visually-deprived patients with congenital peripheral blindness"  
+Martin Breitenseher, F Uhl, D Prayer Wimberger, L Deecke, S Trattnig, J Kramer.  
 Diagnostic Neuroradiology Volume 40 pp424-427
 
-
-Canine and human visual cortex intact and responsive despite early retinal blindness - GK Aquire et al.: PLOS med4(6): e230
+<a name="10">10.</a> [![GK Aguirre, ????][External Icon]](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0040230)
+"Canine and human visual cortex intact and responsive despite early retinal blindness"  
+Geoffrey K Aguirre, András M Komáromy, Artur V Cideciyan, David H Brainard, Tomas S Aleman, Alejandro J Roman, Brian B Avants, James C Gee, Marc Korczykowski, William W Hauswirth, Gregory M Acland, Gustavo D Aguirre  
+PLOS med4(6): e230
 
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
