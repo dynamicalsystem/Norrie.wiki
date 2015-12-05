@@ -113,10 +113,10 @@ The Telegraph, 19 March, 2015.
 [Mandy Kendrick](http://www.scientificamerican.com/author/mandy-kendrick)
 Scientific American, August 13, 2009.
 
-<a name="9">9.</a> [![Mandy Kendrick, 2009][External Icon]](http://www.scientificamerican.com/article/device-lets-blind-see-with-tongues/)
-"Tasting the Light: Device Lets the Blind 'See' with Their Tongues"
-[Mandy Kendrick](http://www.scientificamerican.com/author/mandy-kendrick)
-Scientific American, August 13, 2009.
+<a name="9">9.</a> [![Martin Breitenseher, 1998][External Icon]](http://link.springer.com/article/10.1007/s002340050616#page-1)
+"Morphological dissociation between visual pathways and cortex: MRI of visually-deprived patients with congenital peripheral blindness"
+Martin Breitenseher, F Uhl, D Prayer Wimberger, L Deecke, S Trattnig, J Kramer
+Diagnostic Neuroradiology Volume 40 pp424-427
 
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
