@@ -20,7 +20,7 @@ The root cause of all this is assumed to be an inhibition of the production of n
 By the time the eye problems are identified, at birth or soon after, 
 retinal dysplasia has already occurred. Consequently the probability of repairing the eye and returning sight to normality seems remote. However approaches that invest in bypassing the retina and stimulate the intact optic nerve by other means may remain open.
 
-Previous research<sup>[\[ref 9\]](#9</sup> suggests that in a minority of patients with ocular-originating blindness the optical pathways remain intact and the optical cortex appears to be intact in all cases. Undertaking MRI to determine the state of the optic nerve in a portfolio of ND cases would show if this is worthwhile endeavour for Norrie subjects. Several studies have shown retention of function in the 'visual' areas of the brain in congenitally blind people. Research into other means of stimulating the visual pathways with alternative 'imaging' techniques such as soundscapes, echo-location<sup>[\[ref 7\]](#7</sup> or tongue stimulation[\[ref 8\]](#8</sup> could be instructive. 
+Previous research<sup>[\[ref 9\]](#9) [\[ref 10\]](#10)</sup> suggests that in a minority of patients with ocular-originating blindness the optical pathways remain intact and the optical cortex appears to be intact in all cases. Undertaking MRI to determine the state of the optic nerve in a portfolio of ND cases would show if this is worthwhile endeavour for Norrie subjects. Several studies have shown retention of function in the 'visual' areas of the brain in congenitally blind people. Research into other means of stimulating the visual pathways with alternative 'imaging' techniques such as soundscapes, echo-location<sup>[\[ref 7\]](#7)</sup> or tongue stimulation[\[ref 8\]](#8)</sup> could be instructive. 
 
 #Hearing Loss
 Because the hearing deteriorates over time, it seems reasonable to assume that the process differs from the retina.  Hearing performance is normal in early life, degenerating at variable pace over years.  Rehm et al, 2002<sup>[\[ref 1\]](#1)</sup> and various underlying works by Berger show that when studying the interaction between the cochlea and its vasculature there are marked differences between mice modelling Norrie and their controls. Verbal evidence from a Norrie subject at the 2015 Norrie Convention[?] suggests that hearing ability in impaired cases varies acutely with both hunger and blood pressure tablets.
@@ -117,6 +117,9 @@ Scientific American, August 13, 2009.
 "Morphological dissociation between visual pathways and cortex: MRI of visually-deprived patients with congenital peripheral blindness"
 Martin Breitenseher, F Uhl, D Prayer Wimberger, L Deecke, S Trattnig, J Kramer
 Diagnostic Neuroradiology Volume 40 pp424-427
+
+
+Canine and human visual cortex intact and responsive despite early retinal blindness - GK Aquire et al.: PLOS med4(6): e230
 
 #Acknowledgements
 This paper is the work of laypeople, the mother and father of a boy with Norrie.  It wouldn’t be possible to write this without the generosity of time and spirit of the scientific community.  Amongst those who have given of both the following have sparked a large amount of thinking and allowed this evolving document to take a useful form.
